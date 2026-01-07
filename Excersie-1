@@ -1,0 +1,274 @@
+kirat@White_Devil MINGW64 ~
+$ pwd
+/c/Users/kirat
+
+kirat@White_Devil MINGW64 ~
+$ mkdir Backend-Dev
+
+kirat@White_Devil MINGW64 ~
+$ cd Backend-Dev
+
+kirat@White_Devil MINGW64 ~/Backend-Dev
+$ pwd
+/c/Users/kirat/Backend-Dev
+
+kirat@White_Devil MINGW64 ~/Backend-Dev
+$ git init
+Initialized empty Git repository in C:/Users/kirat/Backend-Dev/.git/
+
+kirat@White_Devil MINGW64 ~/Backend-Dev (master)
+$ git status
+On branch master
+
+No commits yet
+
+nothing to commit (create/copy files and use "git add" to track)
+
+kirat@White_Devil MINGW64 ~/Backend-Dev (master)
+$ git branch
+
+kirat@White_Devil MINGW64 ~/Backend-Dev (master)
+$ git branch -m main
+
+kirat@White_Devil MINGW64 ~/Backend-Dev (main)
+$ git branch
+
+kirat@White_Devil MINGW64 ~/Backend-Dev (main)
+$ git branch unix-commands-git-github
+fatal: not a valid object name: 'main'
+
+kirat@White_Devil MINGW64 ~/Backend-Dev (main)
+$ git checkout unix-commands-git-github
+error: pathspec 'unix-commands-git-github' did not match any file(s) known to git
+
+kirat@White_Devil MINGW64 ~/Backend-Dev (main)
+$ git branch
+
+kirat@White_Devil MINGW64 ~/Backend-Dev (main)
+$ touch README.md
+
+kirat@White_Devil MINGW64 ~/Backend-Dev (main)
+$ ls
+README.md
+
+kirat@White_Devil MINGW64 ~/Backend-Dev (main)
+$ nano README.md
+
+kirat@White_Devil MINGW64 ~/Backend-Dev (main)
+$ cat README.md
+This is the practice repository created to Unix Commands, Git and Github basics.
+
+kirat@White_Devil MINGW64 ~/Backend-Dev (main)
+$ git status
+On branch main
+
+No commits yet
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        README.md
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+kirat@White_Devil MINGW64 ~/Backend-Dev (main)
+$ git add README.md
+warning: in the working copy of 'README.md', LF will be replaced by CRLF the next time Git touches it
+
+kirat@White_Devil MINGW64 ~/Backend-Dev (main)
+$ git status
+On branch main
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+        new file:   README.md
+
+
+kirat@White_Devil MINGW64 ~/Backend-Dev (main)
+$ git commit -m "README.md"
+Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: unable to auto-detect email address (got 'kirat@White_Devil.(none)')
+
+kirat@White_Devil MINGW64 ~/Backend-Dev (main)
+$ nano README.md
+
+kirat@White_Devil MINGW64 ~/Backend-Dev (main)
+$ cat README.md
+This is the practice repository created to Unix C
+
+kirat@White_Devil MINGW64 ~/Backend-Dev (main)
+$ git status
+On branch main
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+        new file:   README.md
+
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   README.md
+
+
+kirat@White_Devil MINGW64 ~/Backend-Dev (main)
+$ git add README.md
+warning: in the working copy of 'README.md', LF will be replaced by CRLF the next time Git touches it
+
+kirat@White_Devil MINGW64 ~/Backend-Dev (main)
+$ git commit -m "Add README with rules."
+Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: unable to auto-detect email address (got 'kirat@White_Devil.(none)')
+
+kirat@White_Devil MINGW64 ~/Backend-Dev (main)
+$ https://github.com/bhav2509/GIT_Basics
+bash: https://github.com/bhav2509/GIT_Basics: No such file or directory
+
+kirat@White_Devil MINGW64 ~/Backend-Dev (main)
+$ git remote add origin https://github.com/bhav2509/GIT_Basics
+
+kirat@White_Devil MINGW64 ~/Backend-Dev (main)
+$ git remote -v
+origin  https://github.com/bhav2509/GIT_Basics (fetch)
+origin  https://github.com/bhav2509/GIT_Basics (push)
+
+kirat@White_Devil MINGW64 ~/Backend-Dev (main)
+$ git branch
+
+kirat@White_Devil MINGW64 ~/Backend-Dev (main)
+$ git push -u origin unix-commands-git-github
+error: src refspec unix-commands-git-github does not match any
+error: failed to push some refs to 'https://github.com/bhav2509/GIT_Basics'
+
+kirat@White_Devil MINGW64 ~/Backend-Dev (main)
+$ git push -u origin https://github.com/bhav2509/GIT_Basics
+fatal: invalid refspec 'https://github.com/bhav2509/GIT_Basics'
+
+kirat@White_Devil MINGW64 ~/Backend-Dev (main)
+$ git branch
+
+kirat@White_Devil MINGW64 ~/Backend-Dev (main)
+$ git checkout -b unix-commands-git-github
+Switched to a new branch 'unix-commands-git-github'
+
+kirat@White_Devil MINGW64 ~/Backend-Dev (unix-commands-git-github)
+$ git branch
+
+kirat@White_Devil MINGW64 ~/Backend-Dev (unix-commands-git-github)
+$ git push -u origin unix-commands-git-github
+error: src refspec unix-commands-git-github does not match any
+error: failed to push some refs to 'https://github.com/bhav2509/GIT_Basics'
+
+kirat@White_Devil MINGW64 ~/Backend-Dev (unix-commands-git-github)
+$ git log --online
+fatal: your current branch 'unix-commands-git-github' does not have any commits yet
+
+kirat@White_Devil MINGW64 ~/Backend-Dev (unix-commands-git-github)
+$ git add README.md
+
+kirat@White_Devil MINGW64 ~/Backend-Dev (unix-commands-git-github)
+$ git commit -m "Add README file"
+Author identity unknown
+
+*** Please tell me who you are.
+
+Run
+
+  git config --global user.email "you@example.com"
+  git config --global user.name "Your Name"
+
+to set your account's default identity.
+Omit --global to set the identity only in this repository.
+
+fatal: unable to auto-detect email address (got 'kirat@White_Devil.(none)')
+
+kirat@White_Devil MINGW64 ~/Backend-Dev (unix-commands-git-github)
+$ git remote -v
+origin  https://github.com/bhav2509/GIT_Basics (fetch)
+origin  https://github.com/bhav2509/GIT_Basics (push)
+
+kirat@White_Devil MINGW64 ~/Backend-Dev (unix-commands-git-github)
+$ git branch
+
+kirat@White_Devil MINGW64 ~/Backend-Dev (unix-commands-git-github)
+$ git push -u origin unix-commands-git-github
+error: src refspec unix-commands-git-github does not match any
+error: failed to push some refs to 'https://github.com/bhav2509/GIT_Basics'
+
+kirat@White_Devil MINGW64 ~/Backend-Dev (unix-commands-git-github)
+$ ^C
+
+kirat@White_Devil MINGW64 ~/Backend-Dev (unix-commands-git-github)
+$ git config --global user.name "Bhav Mangal"
+
+kirat@White_Devil MINGW64 ~/Backend-Dev (unix-commands-git-github)
+$ git config --global user.email "bahvmangal73@gmail.com"
+
+kirat@White_Devil MINGW64 ~/Backend-Dev (unix-commands-git-github)
+$ git config --global --list
+user.name=Bhav Mangal
+user.email=bahvmangal73@gmail.com
+
+kirat@White_Devil MINGW64 ~/Backend-Dev (unix-commands-git-github)
+$ git branch
+
+kirat@White_Devil MINGW64 ~/Backend-Dev (unix-commands-git-github)
+$ git add README.md
+
+kirat@White_Devil MINGW64 ~/Backend-Dev (unix-commands-git-github)
+$ git commit -m "Add README file for GIT and UNIX Practice"
+[unix-commands-git-github (root-commit) 3f50449] Add README file for GIT and UNIX Practice
+ 1 file changed, 1 insertion(+)
+ create mode 100644 README.md
+
+kirat@White_Devil MINGW64 ~/Backend-Dev (unix-commands-git-github)
+$ git log --online
+fatal: unrecognized argument: --online
+
+kirat@White_Devil MINGW64 ~/Backend-Dev (unix-commands-git-github)
+$ git push -u origin unix-commands-git-github
+info: please complete authentication in your browser...
+remote: Repository not found.
+fatal: repository 'https://github.com/bhav2509/GIT_Basics/' not found
+
+kirat@White_Devil MINGW64 ~/Backend-Dev (unix-commands-git-github)
+$
+
+kirat@White_Devil MINGW64 ~/Backend-Dev (unix-commands-git-github)
+$ git push -u origin unix-commands-git-github
+info: please complete authentication in your browser...
+remote: Repository not found.
+fatal: repository 'https://github.com/bhav2509/GIT_Basics/' not found
+
+kirat@White_Devil MINGW64 ~/Backend-Dev (unix-commands-git-github)
+$ git push -u origin unix-commands-git-github
+info: please complete authentication in your browser...
+remote: Repository not found.
+fatal: repository 'https://github.com/bhav2509/GIT_Basics/' not found
+
+kirat@White_Devil MINGW64 ~/Backend-Dev (unix-commands-git-github)
+$
